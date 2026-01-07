@@ -70,7 +70,7 @@ CSS
 &nbsp;  
  
 ---  
-¿Por qué usarlo?
+### ¿Por qué usarlo?
 Claridad: Sabes exactamente que .product-card__button pertenece a .product-card y no a un formulario.
 
 Modularidad: Puedes mover el bloque .product-card a cualquier parte de tu web sin que sus estilos se rompan.
