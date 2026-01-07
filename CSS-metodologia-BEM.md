@@ -2,19 +2,19 @@ La metodología BEM (Block, Element, Modifier) es una convención de nomenclatur
 
 Aquí tienes el desglose con un ejemplo real: un Componente de Tarjeta de Producto.
 
-1. Block (Bloque) [bloque]
+1. **Block (Bloque) [bloque]**
 Es el componente independiente y con significado por sí mismo. Es el contenedor principal.
 
 Regla: No se usan IDs, solo clases.
 
 Ejemplo: .card
 
-2. Element (Elemento) [bloque__elemento]
+2. **Element (Elemento) [bloque__elemento]**
 Es una parte del bloque que no tiene significado fuera de él. Se une al bloque con dos guiones bajos (__).
 
 Ejemplo: .card__title, .card__price, .card__button
 
-3. Modifier (Modificador) [bloque--modificador] o [bloque__elemento--modificador]
+3. **Modifier (Modificador) [bloque--modificador] o [bloque__elemento--modificador]**
 Se usa para cambiar la apariencia, estado o comportamiento de un bloque o elemento. Se une con dos guiones medios (--).
 
 Ejemplo: .card--featured (para una tarjeta destacada) o .card__button--disabled.
