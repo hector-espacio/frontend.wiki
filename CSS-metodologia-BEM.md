@@ -75,5 +75,5 @@ Claridad: Sabes exactamente que .product-card__button pertenece a .product-card 
 
 Modularidad: Puedes mover el bloque .product-card a cualquier parte de tu web sin que sus estilos se rompan.
 
-Adiós al Nesting infinito: Evitas hacer cosas como .container div ul li a, que son un infierno de mantener. En BEM, casi todo tiene una especificidad plana (una sola clase).
+### Adiós al Nesting infinito: Evitas hacer cosas como .container div ul li a, que son un infierno de mantener. En BEM, casi todo tiene una especificidad plana (una sola clase).
 ---
