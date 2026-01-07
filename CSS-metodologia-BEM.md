@@ -28,7 +28,8 @@ Ejemplo Real: Una Tarjeta de E-commerce
 Imagina que estás maquetando un producto. Así se vería el código siguiendo BEM:
 &nbsp;  
 &nbsp;  
----  
+
+--- --- 
 HTML
 ```
 <div class="product-card">
@@ -42,6 +43,7 @@ HTML
   </button>
 </div>
 ```
+--- ---
 CSS
 ```
 /* Estilos del Bloque */
@@ -67,7 +69,6 @@ CSS
   cursor: not-allowed; 
 }
 ```
-&nbsp;  
  
 ---  
 ### ¿Por qué usarlo?
@@ -75,5 +76,4 @@ Claridad: Sabes exactamente que .product-card__button pertenece a .product-card 
 
 Modularidad: Puedes mover el bloque .product-card a cualquier parte de tu web sin que sus estilos se rompan.
 
-### Adiós al Nesting infinito: Evitas hacer cosas como .container div ul li a, que son un infierno de mantener. En BEM, casi todo tiene una especificidad plana (una sola clase).
----
+ Adiós al Nesting infinito: Evitas hacer cosas como .container div ul li a, que son un infierno de mantener. En BEM, casi todo tiene una especificidad plana (una sola clase).
