@@ -9,12 +9,7 @@ Esta página es mi **cuaderno personal de aprendizaje** mientras desarrollo proy
 - Técnicas de diseño y organización de código (por ejemplo, BEM, Flexbox, Grid).
 - Trucos y soluciones a problemas que encuentro al desarrollar.
 
-
-Si estás interesado en seguir mi progreso o aprender conmigo, ¡bienvenido! 🚀
-
 ---
+### Si estás interesado en seguir mi progreso o aprender conmigo, ¡bienvenido! 🚀
 
-## Cómo está organizada
-
-- Una página por tema: HTML, CSS, JavaScript, 
 
