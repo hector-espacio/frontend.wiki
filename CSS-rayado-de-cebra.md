@@ -55,13 +55,13 @@ tr:nth-child(odd) hijos impares
   <style>
     table {
       width: 100%;
-      border-collapse: collapse;
+      border-collapse: collapse; /*necesario para que no haya distintos celdas separadas por espacios, osea estan pegadas*/
       font-family: sans-serif;
     }
 
     th, td {
       padding: 10px;
-      border: 1px solid #ddd;
+      border: 1px solid #ddd;/*se aplica bordes a cada celda*/
     }
 
     /* LA MAGIA SUCEDE AQUÍ */
