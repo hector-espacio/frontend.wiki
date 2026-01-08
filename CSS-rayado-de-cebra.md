@@ -1,4 +1,4 @@
-# Definición
+# Definición seudoclase nth-child()
 
 1. La pseudo-clase :nth-child() es un selector de CSS que permite seleccionar elementos basándose en su posición dentro de un grupo de elementos hermanos.
 El argumento even (par) es una palabra clave específica que selecciona todos los elementos cuya posición sea un número par ($2, 4, 6, 8...$).
@@ -41,6 +41,6 @@ entonces tr:nth-child significaria los hijos de posicion esima de tr, el conteo 
 
 tr:nth-child(even) hijos pares
 
-# Conclusion: usar la seudoclase nth() puede aplicarse a cualquier etiqueta sea p:nth-child(even), img:nth-child(odd) y se aplicara segun el valor dentro del parentesis
+# Conclusion: usar la seudoclase nth-child() puede aplicarse a cualquier etiqueta sea p:nth-child(even), img:nth-child(odd) y se aplicara segun el valor dentro del parentesis
 
 tr:nth-child(odd) hijos impares
