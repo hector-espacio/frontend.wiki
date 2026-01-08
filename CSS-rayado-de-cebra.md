@@ -44,3 +44,44 @@ tr:nth-child(even) hijos pares
 # Conclusion: usar la seudoclase nth-child() puede aplicarse a cualquier etiqueta sea p:nth-child(even), img:nth-child(odd) y se aplicara segun el valor dentro del parentesis
 
 tr:nth-child(odd) hijos impares
+
+--- ---
+## El css oficial para crear el rayado de cebra estandar es:
+
+```
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: sans-serif;
+    }
+
+    th, td {
+      padding: 10px;
+      border: 1px solid #ddd;
+    }
+
+    /* LA MAGIA SUCEDE AQUÍ */
+    tr:nth-child(even) {
+      background-color: #f2f2f2; /* Color gris claro para filas 2, 4, 6... */
+    }
+
+    th {
+      background-color: #333;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <table>
+    <tr><th>ID</th><th>Producto</th></tr>
+    <tr><td>1</td><td>Manzanas</td></tr> <tr><td>2</td><td>Peras</td></tr>    <tr><td>3</td><td>Naranjas</td></tr> <tr><td>4</td><td>Plátanos</td></tr> </table>
+
+</body>
+</html>
+```
+<img width="544" height="247" alt="2026-01-08-123634_1366x768_scrot" src="https://github.com/user-attachments/assets/58c80944-abce-40a8-a847-071719fe68f1" />
