@@ -41,4 +41,6 @@ entonces tr:nth-child significaria los hijos de posicion esima de tr, el conteo 
 
 tr:nth-child(even) hijos pares
 
+# Conclusion: usar la seudoclase nth() puede aplicarse a cualquier etiqueta sea p:nth-child(even), img:nth-child(odd) y se aplicara segun el valor dentro del parentesis
+
 tr:nth-child(odd) hijos impares
