@@ -8,7 +8,7 @@ Su uso principal en tablas es crear el efecto de "Zebra Striping" (Rayado de Ceb
 
     • Legibilidad: Ayuda al ojo humano a seguir una fila de datos de izquierda a derecha sin saltarse de línea.
 
-    • Mantenibilidad: No necesitas poner ```<tr class="gris">```. Si borras una fila, el CSS se recalcula automáticamente y el patrón no se rompe.
+    • Mantenibilidad: No necesitas poner ```<tr class="gris">``` alternando las filas directamente en la etiqueta tr dl html. Si borras una fila, el CSS se recalcula automáticamente y el patrón no se rompe.
 
 3. Ejemplo Práctico: Código Sencillo
 A continuación, un ejemplo minimalista donde aplicamos un fondo gris suave solo a las filas pares.
