@@ -13,27 +13,18 @@ A continuación, un ejemplo minimalista donde aplicamos un fondo gris suave solo
 Código HTML y CSS donde aplicamos un fondo gris suave solo a las filas pares.Código HTML y CSS
 
 ```
-<!DOCTYPE html>
-<html>
-<head>
-
-  <style>
+ <style>
    
     tr:nth-child(even) {
       background-color: skyblue; /* Color para filas 2, 4, 6... */
     }
 
   </style>
-</head>
-<body>
 
   <table>
     <tr><th>ID</th><th>Producto</th></tr>
     <tr><td>1</td><td>Manzanas</td></tr> <tr><td>2</td><td>Peras</td></tr>    
     <tr><td>3</td><td>Naranjas</td></tr> <tr><td>4</td><td>Plátanos</td></tr> 
   </table>
-
-</body>
-</html>
 ```
 <img width="134" height="150" alt="2026-01-08-120403_1366x768_scrot" src="https://github.com/user-attachments/assets/d087b08e-c032-40a1-9c0c-f7e2c2efc536" />
