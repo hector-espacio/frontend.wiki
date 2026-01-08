@@ -28,3 +28,17 @@ Código HTML y CSS donde aplicamos un fondo gris suave solo a las filas pares.C�
 </table>
 ```
 <img width="134" height="150" alt="2026-01-08-120403_1366x768_scrot" src="https://github.com/user-attachments/assets/d087b08e-c032-40a1-9c0c-f7e2c2efc536" />
+
+
+
+
+porque se llama nth-child? 
+La traducción literal
+• En español: n + ésimo = Enésimo (un número de posición cualquiera). Primero, segundo, tercero etc
+• En inglés: n + th = nth (un número de posición cualquiera). First, second, third, fourth, fiveth, sixth por eso sigue el th
+
+entonces tr:nth-child significaria los hijos de posicion esima de tr, el conteo empieza desde 1,2,3..n
+
+tr:nth-child(even) hijos pares
+
+tr:nth-child(odd) hijos impares
