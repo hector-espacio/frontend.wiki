@@ -1,6 +1,6 @@
-1. Definición
+# Definición
 
-La pseudo-clase :nth-child() es un selector de CSS que permite seleccionar elementos basándose en su posición dentro de un grupo de elementos hermanos.
+1. La pseudo-clase :nth-child() es un selector de CSS que permite seleccionar elementos basándose en su posición dentro de un grupo de elementos hermanos.
 El argumento even (par) es una palabra clave específica que selecciona todos los elementos cuya posición sea un número par ($2, 4, 6, 8...$).
 
 2. ¿Para qué se utiliza?
